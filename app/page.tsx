@@ -44,7 +44,7 @@ export default function Home() {
             <p className="hero-intro">
               Jag är frilansande ljudtekniker för scen med över 20 års
               erfarenhet. Mitt mål är att ljudet ska stödja det som händer på
-              scen och ge publiken en tydlig, levande upplevelse.
+              scen och ge publiken en tydlig och levande upplevelse.
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export default function Home() {
                 förstå produktionen: vad som ska hända på scen, vad publiken
                 behöver höra och vilka förutsättningar lokalen ger. Sedan får
                 tekniken stötta uttrycket, så att artisterna kan fokusera på
-                sitt och publiken på upplevelsen.
+                sitt framförande och publiken på upplevelsen.
               </p>
             </div>
           </div>
