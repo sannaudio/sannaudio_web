@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Sannaudio AB – Liveljudtekniker Sanna Nordlander",
+  title: "Sannaudio AB – Ljudtekniker | Sanna Nordlander",
   description:
-    "Sanna Nordlander är liveljudtekniker för scen och driver Sannaudio AB i Stockholm. Kontakta Sanna om liveljud till din produktion.",
+    "Sanna Nordlander är Ljudtekniker för scen och driver Sannaudio AB i Stockholm. Kontakta Sanna om ljud till din produktion.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

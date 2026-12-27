@@ -2,7 +2,7 @@ import Image from "next/image";
 import PhotoSlideshow from "./PhotoSlideshow";
 
 const starts = [
-  ["01", "Berätta om produktionen", "Vad händer på scen, och vad behöver publiken höra?"],
+  ["01", "Berätta om produktionen", "Vad ska hända på scen, och vad behöver ni hjälp med?"],
   ["02", "Stäm av förutsättningarna", "Vi pratar om scenen, lokalen och vad produktionen behöver."],
   ["03", "Hitta rätt upplägg", "Vi planerar nästa steg tillsammans."],
 ];
@@ -35,16 +35,16 @@ export default function Home() {
       <main>
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="eyebrow-dot" /> Ljudteknik · Stockholm · Sverige</p>
+            <p className="eyebrow"><span className="eyebrow-dot" /> Ljudtekniker · Stockholm · Sverige</p>
             <h1 id="hero-title">
               Sanna
               <br />
               <span>Nordlander.</span>
             </h1>
             <p className="hero-intro">
-              Jag arbetar med liveljud för scen och har över 20 års erfarenhet.
-              Mitt mål är att ljudet ska stödja det som händer på scen och ge
-              publiken en tydlig, levande upplevelse.
+              Jag är frilansande ljudtekniker för scen med över 20 års
+              erfarenhet. Mitt mål är att ljudet ska stödja det som händer på
+              scen och ge publiken en tydlig, levande upplevelse.
             </p>
           </div>
 

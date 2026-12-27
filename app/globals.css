@@ -23,6 +23,12 @@ html {
   scroll-behavior: smooth;
 }
 
+#om-sannaudio,
+#sa-borjar-vi,
+#kontakt {
+  scroll-margin-top: 92px;
+}
+
 body {
   margin: 0;
   background: var(--paper);
@@ -42,14 +48,16 @@ a {
 }
 
 .site-shell {
-  overflow: hidden;
+  overflow-x: clip;
 }
 
 .site-header {
-  position: absolute;
+  position: sticky;
   z-index: 5;
   top: 0;
   width: 100%;
+  background: rgb(245 243 237 / 94%);
+  backdrop-filter: blur(14px);
 }
 
 .navigation {
@@ -112,10 +120,10 @@ a {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
-  min-height: 790px;
+  min-height: 698px;
   align-items: center;
   gap: clamp(45px, 7vw, 110px);
-  padding: 150px max(48px, calc((100vw - 1440px) / 2)) 120px;
+  padding: 58px max(48px, calc((100vw - 1440px) / 2)) 120px;
 }
 
 .hero-copy {
@@ -287,7 +295,7 @@ a {
   display: grid;
   grid-template-columns: minmax(150px, 0.42fr) minmax(0, 1.4fr) minmax(180px, 0.65fr);
   gap: 40px;
-  min-height: 560px;
+  min-height: max(560px, 100svh);
   align-items: start;
   padding: 72px max(48px, calc((100vw - 1440px) / 2)) 80px;
   border-top: 1px solid var(--line);
@@ -572,13 +580,13 @@ a {
 
 @media (min-width: 1600px) {
   .hero {
-    min-height: 880px;
+    min-height: 788px;
   }
 }
 
 @media (max-width: 1050px) {
   .hero {
-    min-height: 700px;
+    min-height: 608px;
   }
 
   .hero h1 {
@@ -623,6 +631,12 @@ a {
 }
 
 @media (max-width: 720px) {
+  #om-sannaudio,
+  #sa-borjar-vi,
+  #kontakt {
+    scroll-margin-top: 74px;
+  }
+
   .navigation {
     width: calc(100% - 40px);
     min-height: 74px;
@@ -651,7 +665,7 @@ a {
     grid-template-columns: 1fr;
     min-height: auto;
     gap: 47px;
-    padding: 148px 20px 94px;
+    padding: 74px 20px 94px;
   }
 
   .hero-copy {
