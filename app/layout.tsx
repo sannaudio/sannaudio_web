@@ -1,29 +1,16 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Sannaudio AB",
-  description: "Sannaudio AB – [ersätt med kort beskrivning av er verksamhet].",
+  title: "Sannaudio AB – Liveljudtekniker Sanna Nordlander",
+  description:
+    "Sanna Nordlander är liveljudtekniker för scen och driver Sannaudio AB i Stockholm. Kontakta Sanna om liveljud till din produktion.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="sv"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="sv">
+      <body>{children}</body>
     </html>
   );
 }
